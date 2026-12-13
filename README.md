@@ -572,6 +572,16 @@ Initial complete release featuring multi-discipline training tracking, HYROX sup
 
 **Shubham Suryakant Patil**
 
+---
+
+## Copyright
+
+Copyright © 2026 Shubham Suryakant Patil. All rights reserved.
+
+SHUBX, its source code, visual assets, branding, and documentation are provided for portfolio and demonstration purposes only.
+
+No permission is granted to copy, modify, redistribute, publish, sublicense, sell, or commercially use this project or substantial portions of it without prior written permission from the copyright owner.
+
 GitHub: [@shubhpatil27](https://github.com/shubhpatil27)
 
 ---
