@@ -67,3 +67,5 @@ android/local.properties
 
 # Gradle generated reports
 /android/build/reports/
+
+*.code-workspace

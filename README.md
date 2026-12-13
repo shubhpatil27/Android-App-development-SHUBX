@@ -1,16 +1,16 @@
-# SHUBX
+\# SHUBX
 
-\<p align="center">
-&#x20; \<strong>DEFINE YOUR X.\</strong>
-\</p>
+<p align="center">
+  <strong>DEFINE YOUR X.</strong>
+</p>
 
-\<p align="center">
-&#x20; A personalized multi-discipline fitness tracking application built with Flutter.
-\</p>
+<p align="center">
+  A personalized multi-discipline fitness tracking application built with Flutter.
+</p>
 
-\<p align="center">
-&#x20; \<img src="assets/readme/demo.gif" width="300" alt="SHUBX App Demo">
-\</p>
+<p align="center">
+  <img src="assets/demo.gif" width="260" alt="SHUBX Demo">
+</p>
 
 ---
 
@@ -28,21 +28,31 @@ The app brings **strength training, running, walking, cardio, and HYROX training
 
 ## App Preview
 
-\<p align="center">
-&#x20; \<img src="assets/readme/home.png" width="230" alt="SHUBX Home">
-&#x20; \<img src="assets/readme/training.png" width="230" alt="SHUBX Training">
-&#x20; \<img src="assets/readme/progress.png" width="230" alt="SHUBX Progress">
-\</p>
+<p align="center">
+  <img src="assets/home.png" width="190" alt="SHUBX Home">
+  &nbsp;&nbsp;
+  <img src="assets/training.png" width="190" alt="SHUBX Training">
+  &nbsp;&nbsp;
+  <img src="assets/progress.png" width="190" alt="SHUBX Progress">
+</p>
 
-\<p align="center">
-&#x20; \<em>Home • Training • Progress\</em>
-\</p>
+<p align="center">
+  <strong>Home &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Training &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Progress</strong>
+</p>
 
-\<br>
+<br>
 
-\<p align="center">   \<img src="assets/readme/history.png" width="230" alt="SHUBX History">   \<img src="assets/readme/profile.png" width="230" alt="SHUBX Profile">   \<img src="assets/readme/auth.png" width="230" alt="SHUBX Authentication"> \</p>
+<p align="center">
+  <img src="assets/history.png" width="190" alt="SHUBX History">
+  &nbsp;&nbsp;
+  <img src="assets/profile.png" width="190" alt="SHUBX Profile">
+  &nbsp;&nbsp;
+  <img src="assets/auth.png" width="190" alt="SHUBX Authentication">
+</p>
 
-\<p align="center">   \<em>History • Profile • Authentication\</em> \</p>
+<p align="center">
+  <strong>History &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Profile &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Authentication</strong>
+</p>
 
 ---
 
@@ -56,7 +66,7 @@ The app brings **strength training, running, walking, cardio, and HYROX training
 - Dedicated HYROX Full Simulation logger
 - Custom HYROX training sessions
 - Calendar-based workout history
-- Full workout detail views
+- Detailed workout views
 - Edit and delete completed workouts
 - Current and all-time progress analytics
 - Training streak tracking
@@ -145,15 +155,7 @@ SHUBX supports multiple cardio activities, including:
 - Jump Rope
 - Other cardio activities
 
-Metrics adapt to the selected activity and can include:
-
-- Distance
-- Duration
-- Pace
-- Speed
-- Floors
-- Repetitions
-- Rounds
+Metrics adapt to the selected activity and can include distance, duration, pace, speed, floors, repetitions, and rounds.
 
 ---
 
@@ -340,16 +342,16 @@ Firebase provides:
 
 ## Tech Stack
 
-| Technology                  | Purpose                                |
-| --------------------------- | -------------------------------------- |
-| **Flutter**                 | Android application framework          |
-| **Dart**                    | Application language                   |
-| **SQLite / sqflite**        | Relational local workout database      |
-| **SharedPreferences**       | Local preferences and onboarding state |
-| **Firebase Authentication** | Account creation and authentication    |
-| **Cloud Firestore**         | Cloud backup and restoration           |
-| **Material Design**         | UI foundation                          |
-| **Git / GitHub**            | Version control and source hosting     |
+| Technology | Purpose |
+| --- | --- |
+| **Flutter** | Android application framework |
+| **Dart** | Application language |
+| **SQLite / sqflite** | Relational local workout database |
+| **SharedPreferences** | Local preferences and onboarding state |
+| **Firebase Authentication** | Account creation and authentication |
+| **Cloud Firestore** | Cloud backup and restoration |
+| **Material Design** | UI foundation |
+| **Git / GitHub** | Version control and source hosting |
 
 ---
 
@@ -530,7 +532,7 @@ Some of the core engineering work behind SHUBX includes:
 - Calendar-based workout history
 - Universal workout editing and deletion
 - Two-week and all-time analytics
-- Firebase authentication integration
+- Firebase Authentication integration
 - Password recovery and email verification
 - Local-first data persistence
 - Firestore cloud backup and restoration
@@ -554,9 +556,7 @@ SHUBX does not define that goal for the user.
 
 It gives them the tools to:
 
-\<p align="center">
-&#x20; \<strong>DEFINE YOUR X.\</strong>
-\</p>
+> ### DEFINE YOUR X.
 
 ---
 
@@ -576,7 +576,4 @@ GitHub: [@shubhpatil27](https://github.com/shubhpatil27)
 
 ---
 
-\<p align="center">
-&#x20; \<strong>SHUBX\</strong>\<br>
-&#x20; \<sub>DEFINE YOUR X.\</sub>
-\</p>
+### SHUBX — DEFINE YOUR X.
